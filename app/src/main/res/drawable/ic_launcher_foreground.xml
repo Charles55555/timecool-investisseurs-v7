@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Fond blanc arrondi -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M24,54 A30,30 0 1,1 84,54 A30,30 0 1,1 24,54Z"/>
+
+    <!-- Étoile investisseur (or) -->
+    <path
+        android:fillColor="#FBBC04"
+        android:pathData="M54,30 L58,44 L73,44 L61,53 L65,67 L54,58 L43,67 L47,53 L35,44 L50,44 Z"/>
+
+</vector>
